@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { OperatorRole, CreateOperatorRole, UpdateOperatorRole, QueryOperatorRoleDto } from "./types";
 
 export default class OperatorRoles extends ApiModule implements RestApiModuleI {

@@ -1,5 +1,5 @@
 import { Company, CompanyAddress, PaymentMethod } from "../companies/types";
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { CreateOwnCompany, UpdateOwnCompany, QueryOwnCompanyDto, CreateOwnCompanyAddress, CreateOwnPaymentMethod } from "./types";
 
 export default class Companies extends ApiModule implements RestApiModuleI {

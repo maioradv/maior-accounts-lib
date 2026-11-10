@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { Plan, CreatePlan, UpdatePlan, QueryPlanDto, FindAllPlanDto, FindOnePlanDto } from "./types";
 
 export default class Plans extends ApiModule implements RestApiModuleI {

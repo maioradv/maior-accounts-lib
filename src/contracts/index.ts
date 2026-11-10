@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { Contract, CreateContract, UpdateContract, QueryContractDto } from "./types";
 
 export default class Contracts extends ApiModule implements RestApiModuleI {

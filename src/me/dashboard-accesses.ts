@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { DashboardAccess } from "../dashboards/types";
 import { QueryOwnDashboardAccessDto, UpdateOwnDashboardAccess, FindAllOwnDashboardAccess } from "./types";
 

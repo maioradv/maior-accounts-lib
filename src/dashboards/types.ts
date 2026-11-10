@@ -1,4 +1,4 @@
-import { QueryParamsDto, Sorting, SortingParamsDto, BooleanClause, StringClause, WhereClausesDto, EnumClause, NumberClause } from "@maioradv/client-core";
+import { QueryParamsDto, Sorting, SortingParamsDto, BooleanClause, StringClause, WhereClausesDto, EnumClause, NumberClause, MetadataClause, ObjectClause } from "@maioradv/client-core";
 import { WithRequired } from "@maioradv/types";
 
 export type Dashboard = {
@@ -9,6 +9,7 @@ export type Dashboard = {
   domain: string;
   api: string;
   plan: string;
+  config: Record<string,unknown>|null;
   dbsId: number|null;
   masterToken: string|null;
   dashboardTypeId: number;
@@ -35,7 +36,7 @@ export type DashboardType = {
   updatedAt: Date;
 }
 
-type PartialDasboard = Partial<Omit<Dashboard,'id'|'createdAt'|'updatedAt'|'api'|'domain'|'status'|'masterToken'|'updatedPlanAt'>>
+type PartialDasboard = Partial<Omit<Dashboard,'id'|'createdAt'|'updatedAt'|'api'|'domain'|'status'|'masterToken'|'updatedPlanAt'|'config'>>
 
 export type CreateDashboard = PartialDasboard & WithRequired<PartialDasboard,'name'|'plan'|'dashboardTypeId'>
 export type UpdateDashboard = Partial<Omit<CreateDashboard,'dashboardTypeId'|'slug'|'plan'>>
@@ -58,6 +59,7 @@ export type ClausesDashboardDto = WhereClausesDto<{
   status?:EnumClause<DashboardStatus>,
   search?:StringClause,
   dashboardTypeSlug?:StringClause,
+  config?:ObjectClause<MetadataClause>
 }>
 
 export type QueryDashboardDto = QueryParamsDto<SortingDashboardDto,ClausesDashboardDto>

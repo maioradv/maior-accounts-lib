@@ -1,5 +1,5 @@
 import { CustomerSession } from "../customers/types";
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { AccessTokenDto, SignInDto } from "./types";
 
 export class AuthCustomer extends ApiModule {

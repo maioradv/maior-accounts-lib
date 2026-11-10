@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { Service, CreateService, UpdateService, QueryServiceDto, FindOneService } from "./types";
 
 export default class Services extends ApiModule implements RestApiModuleI {

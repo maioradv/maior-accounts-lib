@@ -1,5 +1,5 @@
 import { Contract, QueryContractDto } from "../contracts/types";
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { Invoice, QueryInvoiceDto } from "../invoices/types";
 import { CreateOrderResponse, Order, OrderItem } from "../orders/types";
 import { CreateOwnOrder, FindOneOwnOrderDto, QueryOwnOrderDto } from "./types";

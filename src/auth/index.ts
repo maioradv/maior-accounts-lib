@@ -1,5 +1,5 @@
 import { AxiosInstance } from "axios";
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { Jwt } from "./types";
 import AuthApiToken from "./apitoken";
 import { AuthCustomer } from "./customer";

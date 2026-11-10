@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { OrderTemplate, CreateOrderTemplate, UpdateOrderTemplate, QueryOrderTemplateDto, OrderItemTemplate, CreateOrderItemTemplate, ServiceTemplate, CreateServiceTemplate, FindOneOrderTemplate } from "./types";
 
 export default class OrderTemplates extends ApiModule implements RestApiModuleI {

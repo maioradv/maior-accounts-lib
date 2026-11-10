@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { activityLogsResolvers, QueryActivityLogGQLDto } from "./graphql";
 import { ActivityLog, CreateActivityLog, UpdateActivityLog, QueryActivityLogDto } from "./types";
 
@@ -28,7 +28,7 @@ export default class ActivityLogs extends ApiModule implements RestApiModuleI {
   }
 
   removeMany(id:number|number[]) {
-    return this._graphql<RemoveGQL>(activityLogsResolvers.mutation.removeActivityLogs,{
+    return this._graphql<BulkResponse>(activityLogsResolvers.mutation.removeActivityLogs,{
       id
     })
   }

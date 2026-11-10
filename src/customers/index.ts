@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL, GraphApiModuleI  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL, GraphApiModuleI  } from "@maioradv/client-core";
 import { QueryCustomerGQLDto, customersResolvers } from "./graphql";
 import { Customer, CreateCustomer, UpdateCustomer, QueryCustomerDto, PushCustomer, CustomerProfile, UpdateCustomerProfile } from "./types";
 
@@ -39,8 +39,8 @@ export default class Customers extends ApiModule implements RestApiModuleI, Grap
     return this._graphql<PaginatedGQL<Customer>>(customersResolvers.query.customers,args)
   }
 
-  removeMany(id:number|number[]): Promise<RemoveGQL> {
-    return this._graphql<RemoveGQL>(customersResolvers.mutation.removeCustomers,{
+  removeMany(id:number|number[]): Promise<BulkResponse> {
+    return this._graphql<BulkResponse>(customersResolvers.mutation.removeCustomers,{
       id
     })
   }

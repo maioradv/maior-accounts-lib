@@ -1,4 +1,4 @@
-import { RestApiModuleI, ApiModule, queryParams, RemoveGQL, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
+import { RestApiModuleI, ApiModule, queryParams, BulkResponse, PaginatedDto, PaginatedGQL  } from "@maioradv/client-core";
 import { PushSubscription } from "../pushSubscriptions/types";
 import { PutOwnPushSubscriptionDto, QueryOwnPushSubscriptionDto, UpdateOwnPushSubscriptionDto } from "./types";
 

@@ -18,6 +18,7 @@ export const dashboardsResolvers:Resolvers<['dashboards'],['removeDashboards']> 
             domain
             name
             plan
+            config
             api
             masterToken
             dashboardTypeId
