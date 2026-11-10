@@ -1,6 +1,6 @@
 {
   "name": "@maioradv/accounts-lib",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "JS lib for Maior Accounts Api",
   "repository": "https://github.com/maioradv/maior-accounts-lib.git",
   "author": "Maior ADV Srl",
@@ -16,7 +16,7 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@maioradv/client-core": "^0.0.7",
+    "@maioradv/client-core": "^0.0.8",
     "@maioradv/types": "^0.0.8"
   },
   "devDependencies": {

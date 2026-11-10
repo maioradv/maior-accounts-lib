@@ -16,18 +16,18 @@ async function example() {
     console.log(err)
   })*/
   await api.auth()
-  api.dashboards.syncConfig().then(console.log)
-  /*api.dashboards.findAll({
+  //api.dashboards.syncConfig().then(console.log)
+  api.dashboards.findAll({
     where:{
       config:[
         {
           path:'allowReservations',
-          operator:'equals',
-          value:true
+          operator:'not',
+          value:false
         }
       ],
     }
-  }).then(console.log)*/
+  }).then(console.log)
   /*api.dashboards.updateConfig(41,{
     allowBundles:null
   }).then(console.log)*/
