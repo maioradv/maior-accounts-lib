@@ -16,8 +16,16 @@ async function example() {
     console.log(err)
   })*/
   await api.auth()
+  api.authentication.accessibleDashboards({
+    where:{
+      dashboardTypeSlug:'notifications'
+    },
+    sorting:{
+      name:'asc'
+    }
+  }).then(console.log)
   //api.dashboards.syncConfig().then(console.log)
-  api.dashboards.findAll({
+  /*api.dashboards.findAll({
     where:{
       config:[
         {
@@ -27,7 +35,7 @@ async function example() {
         }
       ],
     }
-  }).then(console.log)
+  }).then(console.log)*/
   /*api.dashboards.updateConfig(41,{
     allowBundles:null
   }).then(console.log)*/

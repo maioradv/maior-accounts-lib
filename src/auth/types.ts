@@ -1,7 +1,9 @@
+import { EnumClause, QueryParamsDto, Sorting, SortingParamsDto, StringClause, WhereClausesDto } from "@maioradv/client-core";
 import { ApiToken } from "../apitokens/types";
 import { Customer } from "../customers/types";
 import { Operator } from "../operators/types";
 import Maior from "@maioradv/types";
+import { DashboardStatus } from "../dashboards/types";
 
 export type SignInDto = {
   email:string;
@@ -87,3 +89,21 @@ export enum Permission {
 
   push_customer = 'push_customer'
 }
+
+export type SortingAuthDashboardsDto = SortingParamsDto<{
+  plan?:Sorting,
+  domain?:Sorting,
+  name?:Sorting,
+}>
+
+export type ClausesAuthDashboardsDto = WhereClausesDto<{
+  api?:StringClause,
+  name?:StringClause,
+  domain?:StringClause,
+  plan?:StringClause,
+  status?:EnumClause<DashboardStatus>,
+  search?:StringClause,
+  dashboardTypeSlug?:StringClause,
+}>
+
+export type QueryAuthDashboardsDto = QueryParamsDto<SortingAuthDashboardsDto,ClausesAuthDashboardsDto>
