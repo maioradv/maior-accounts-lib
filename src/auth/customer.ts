@@ -39,7 +39,7 @@ export class AuthCustomer extends ApiModule {
     return this._call<CustomerPasskey>('post', '/auth/passkeys/register/verify', data)
   }
 
-  passkeyLoginOptions(data: PasskeyLoginOptionsDto): Promise<PasskeyLoginOptions> {
+  passkeyLoginOptions(data: PasskeyLoginOptionsDto = {}): Promise<PasskeyLoginOptions> {
     return this._call<PasskeyLoginOptions>('post', '/auth/passkeys/login/options', data)
   }
 

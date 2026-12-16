@@ -11,7 +11,7 @@ export type SignInDto = {
 }
 
 /** WebAuthn JSON data accepted by the passkey endpoints. */
-export type PasskeyLoginOptionsDto = { email: string }
+export type PasskeyLoginOptionsDto = { email?: string }
 
 export type PasskeyAttestationResponseDto = {
   clientDataJSON: string;
