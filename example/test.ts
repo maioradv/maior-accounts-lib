@@ -16,14 +16,11 @@ async function example() {
     console.log(err)
   })*/
   await api.auth()
-  api.authentication.accessibleDashboards({
-    where:{
-      dashboardTypeSlug:'notifications'
-    },
+  /*api.authentication.accessibleDashboards({
     sorting:{
       name:'asc'
     }
-  }).then(console.log)
+  }).then(console.log)*/
   //api.dashboards.syncConfig().then(console.log)
   /*api.dashboards.findAll({
     where:{

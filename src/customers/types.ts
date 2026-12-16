@@ -19,6 +19,21 @@ export type CustomerProfile = {
   updatedAt: Date;
 }
 
+export type CustomerPasskey = {
+  id: number;
+  name: string | null;
+  deviceType: 'singleDevice' | 'multiDevice';
+  backedUp: boolean;
+  transports: string[];
+  aaguid: string | null;
+  lastUsedAt: Date | null;
+  counter?: number;
+  credentialId?: string;
+  customerId?: number;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
 export type CustomerSession = {
   id: number;
   refreshToken: string;

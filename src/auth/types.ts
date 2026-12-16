@@ -10,6 +10,73 @@ export type SignInDto = {
   password:string;
 }
 
+/** WebAuthn JSON data accepted by the passkey endpoints. */
+export type PasskeyLoginOptionsDto = { email: string }
+
+export type PasskeyAttestationResponseDto = {
+  clientDataJSON: string;
+  attestationObject: string;
+  authenticatorData?: string;
+  transports?: string[];
+  publicKeyAlgorithm?: number;
+  publicKey?: string;
+}
+
+export type PasskeyRegistrationCredentialDto = {
+  id: string;
+  rawId: string;
+  response: PasskeyAttestationResponseDto;
+  authenticatorAttachment?: 'platform' | 'cross-platform';
+  clientExtensionResults?: Record<string, unknown>;
+  type: 'public-key';
+}
+
+export type VerifyPasskeyRegistrationDto = {
+  name?: string;
+  response: PasskeyRegistrationCredentialDto;
+}
+
+export type PasskeyAssertionResponseDto = {
+  clientDataJSON: string;
+  authenticatorData: string;
+  signature: string;
+  userHandle?: string;
+}
+
+export type PasskeyAuthenticationCredentialDto = {
+  id: string;
+  rawId: string;
+  response: PasskeyAssertionResponseDto;
+  authenticatorAttachment?: 'platform' | 'cross-platform';
+  clientExtensionResults?: Record<string, unknown>;
+  type: 'public-key';
+}
+
+export type VerifyPasskeyLoginDto = {
+  response: PasskeyAuthenticationCredentialDto;
+}
+
+export type PasskeyRegistrationOptions = {
+  challenge: string;
+  rp: { name: string; id: string };
+  user: { id: string; name: string; displayName: string };
+  pubKeyCredParams: Array<{ alg: number; type: 'public-key' }>;
+  timeout?: number;
+  excludeCredentials?: Array<{ id: string; type: 'public-key'; transports?: string[] }>;
+  authenticatorSelection?: Record<string, unknown>;
+  attestation?: string;
+  [key: string]: unknown;
+}
+
+export type PasskeyLoginOptions = {
+  challenge: string;
+  rpId: string;
+  timeout?: number;
+  allowCredentials?: Array<{ id: string; type: 'public-key'; transports?: string[] }>;
+  userVerification?: string;
+  [key: string]: unknown;
+}
+
 export type AccessTokenDto = Maior.AccessTokenDto
 
 export enum JwtContextType {
