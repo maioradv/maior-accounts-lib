@@ -24,6 +24,21 @@ export type OperatorSession = {
   updatedAt: Date;
 }
 
+export type OperatorPasskey = {
+  id: number;
+  name: string | null;
+  deviceType: 'singleDevice' | 'multiDevice';
+  backedUp: boolean;
+  transports: string[];
+  aaguid: string | null;
+  lastUsedAt: Date | null;
+  counter?: number;
+  credentialId?: string;
+  operatorId?: number;
+  createdAt: Date;
+  updatedAt?: Date;
+}
+
 type PartialOperator = Partial<Omit<Operator,'id'|'createdAt'|'updatedAt'>>
 
 export type CreateOperator = PartialOperator & WithRequired<PartialOperator,'email'|'password'|'operatorRoleId'>
