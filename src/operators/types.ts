@@ -31,6 +31,7 @@ export type OperatorPasskey = {
   backedUp: boolean;
   transports: string[];
   aaguid: string | null;
+  rpId: string;
   lastUsedAt: Date | null;
   counter?: number;
   credentialId?: string;

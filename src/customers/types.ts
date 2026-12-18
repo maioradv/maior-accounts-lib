@@ -26,6 +26,7 @@ export type CustomerPasskey = {
   backedUp: boolean;
   transports: string[];
   aaguid: string | null;
+  rpId: string;
   lastUsedAt: Date | null;
   counter?: number;
   credentialId?: string;
